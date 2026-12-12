@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Klinis Dokter Gigi | drg. Agam Ferry E., Sp.PM</title>
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Konfigurasi Warna Kustom (Lavender) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#BDB4FE', /* purple-300 */
+                            DEFAULT: '#9D89FC', /* purple-400 */
+                            dark: '#7E68E0',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- 1. NAVBAR -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="font-bold text-xl text-gray-900 tracking-tight">
+                <span class="text-brand">drg. Agam</span> Ferry, Sp.PM
+            </div>
+            <a href="#produk" class="hidden md:inline-block bg-brand hover:bg-brand-dark text-white font-medium px-5 py-2 rounded-lg transition duration-300">
+                Lihat Panduan
+            </a>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="bg-white pt-16 pb-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
+                Tingkatkan Percaya Diri Klinis Anda: Dari Diagnosis Lesi yang Akurat hingga Peresepan yang Aman.
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-3xl mx-auto">
+                Dua panduan praktis dari Spesialis Penyakit Mulut. Ringkas, berbasis algoritma, dan dirancang untuk digunakan langsung di kursi gigi—bukan untuk menambah tumpukan teori.
+            </p>
+            
+            <!-- MOCKUP GAMBAR HERO (Ganti URL src dengan link gambar Anda) -->
+            <div class="flex justify-center gap-4 mb-10">
+                <img src="URL_GAMBAR_MOCKUP_BUKU_1" alt="Panduan Lesi Oral" class="w-40 md:w-56 drop-shadow-2xl rounded-lg transform -rotate-3 hover:rotate-0 transition duration-300">
+                <img src="URL_GAMBAR_MOCKUP_BUKU_2" alt="Panduan Obat" class="w-40 md:w-56 drop-shadow-2xl rounded-lg transform rotate-3 hover:rotate-0 transition duration-300 mt-8 md:mt-12">
+            </div>
+
+            <a href="#produk" class="inline-block bg-brand hover:bg-brand-dark text-white text-lg font-bold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition duration-300">
+                Lihat Panduan Klinis
+            </a>
+            <p class="mt-4 text-sm text-gray-500">Dipercaya oleh rekan sejawat & mahasiswa koas.</p>
+        </div>
+    </header>
+
+    <!-- 3. PROBLEM-AGITATION SECTION -->
+    <section class="bg-brand-light/30 py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Buku Ajar Terlalu Tebal. Pasien Tidak Bisa Menunggu.</h2>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                Saat lesi mulut yang tidak biasa muncul, atau ketika harus meresepkan obat untuk pasien dengan hipertensi, Anda butuh jawaban <em>sekarang</em>—bukan setelah membaca 50 halaman. Panduan ini adalah <strong>checklist</strong> yang Anda butuhkan di momen kritis tersebut.
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. PRODUCT HUB (KATALOG) -->
+    <section id="produk" class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Pilih Panduan Anda</h2>
+                <p class="text-gray-600">Investasi terbaik untuk praktik klinis sehari-hari.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- KARTU PRODUK 1 -->
+                <div class="border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-xl transition duration-300 flex flex-col h-full bg-white relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-brand text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Untuk Koas & Umum</div>
+                    
+                    <img src="URL_GAMBAR_MOCKUP_BUKU_1" alt="Panduan Lesi Oral" class="w-full h-64 object-contain mb-6">
+                    
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Panduan Diagnosis & Tatalaksana Lesi Oral</h3>
+                    <p class="text-gray-600 mb-6 flex-grow">
+                        Algoritma anamnesis, identifikasi <em>red flags</em> (potensi keganasan), dan rencana tatalaksana awal untuk lesi yang sering ditemui.
+                    </p>
+                    <div class="text-3xl font-extrabold text-brand mb-4">Rp 54.321</div>
+                    
+                    <!-- GANTI HREF DENGAN LINK CHECKOUT SCALEV ANDA -->
+                    <a href="URL_CHECKOUT_SCALEV_LESI_ORAL" class="w-full text-center block bg-brand hover:bg-brand-dark text-white font-bold py-3 px-4 rounded-lg transition duration-300">
+                        Beli Ebook Lesi Oral
+                    </a>
+                </div>
+
+                <!-- KARTU PRODUK 2 -->
+                <div class="border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-xl transition duration-300 flex flex-col h-full bg-white relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Untuk Praktisi</div>
+                    
+                    <img src="URL_GAMBAR_MOCKUP_BUKU_2" alt="Panduan Obat" class="w-full h-64 object-contain mb-6">
+                    
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Panduan Pemilihan Obat untuk Peresepan</h3>
+                    <p class="text-gray-600 mb-6 flex-grow">
+                        Prinsip peresepan aman, interaksi obat, penyesuaian dosis untuk pasien dengan kondisi sistemik, dan panduan antibiotik profilaksis.
+                    </p>
+                    <div class="text-3xl font-extrabold text-brand mb-4">Rp 45.678</div>
+                    
+                    <!-- GANTI HREF DENGAN LINK CHECKOUT SCALEV ANDA -->
+                    <a href="URL_CHECKOUT_SCALEV_OBAT" class="w-full text-center block bg-brand hover:bg-brand-dark text-white font-bold py-3 px-4 rounded-lg transition duration-300">
+                        Beli Panduan Obat
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. BUNDLE UP-SELLING -->
+    <section class="py-16 px-4 bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto text-center bg-gradient-to-r from-gray-800 to-gray-900 border border-gray-700 rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-2 bg-brand"></div>
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Dapatkan Keduanya: Diagnosis Akurat, Peresepan Aman.</h2>
+            <p class="text-lg text-gray-300 mb-8">
+                Bekali diri Anda dengan panduan komprehensif dari anamnesis hingga resep. Hemat <strong class="text-brand-light">20%</strong> dibandingkan membeli terpisah.
+            </p>
+            <div class="text-4xl font-extrabold mb-8">
+                <span class="text-gray-400 line-through text-2xl mr-2">Rp 100.000</span>
+                Rp 80.000
+            </div>
+            
+            <!-- GANTI HREF DENGAN LINK CHECKOUT SCALEV BUNDEL ANDA -->
+            <a href="URL_CHECKOUT_SCALEV_BUNDEL" class="inline-block bg-brand hover:bg-brand-dark text-white text-lg font-bold px-10 py-4 rounded-full shadow-lg transition duration-300">
+                Beli Paket Lengkap Sekarang
+            </a>
+        </div>
+    </section>
+
+    <!-- 6. AUTHOR BIO -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-10">
+            <div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden border-4 border-brand-light flex-shrink-0 shadow-lg">
+                <img src="URL_FOTO_PROFIL_ANDA" alt="drg. Agam Ferry E., Sp.PM" class="w-full h-full object-cover">
+            </div>
+            <div>
+                <h2 class="text-2xl font-bold text-gray-900 mb-4">Ditulis oleh Praktisi, Bukan Hanya Teoretisi.</h2>
+                <p class="text-gray-600 leading-relaxed mb-4">
+                    Saya, <strong>drg. Agam Ferry E., Sp.PM.</strong>, juga pernah berada di posisi Anda—duduk di bangku koas, gugup saat presentasi kasus, dan harus mengambil keputusan cepat di depan pasien.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Panduan ini adalah rangkuman dari pengalaman praktik klinis dan mengajar, agar Anda tidak perlu menghafal 1000 halaman buku untuk mengambil keputusan klinis yang tepat dan aman.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. TESTIMONI -->
+    <section class="py-16 px-4 bg-brand-light/20">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Apa Kata Mereka?</h2>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Testimoni 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-600 italic mb-4">"Sangat membantu saat koas. Algoritmanya jelas, jadi nggak bingung lagi kalau ketemu lesi yang meragukan. Bener-bener penyelamat!"</p>
+                    <div class="font-bold text-gray-900">drg. Sarah</div>
+                    <div class="text-sm text-brand">Mahasiswa Koas FKG</div>
+                </div>
+                <!-- Testimoni 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-600 italic mb-4">"Bagian interaksi obat dan penyesuaian dosis sangat aplikatif. Saya selalu buka panduan ini sebelum menulis resep untuk pasien lansia."</p>
+                    <div class="font-bold text-gray-900">drg. Budi</div>
+                    <div class="text-sm text-brand">Praktisi Klinik</div>
+                </div>
+                <!-- Testimoni 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-600 italic mb-4">"Ringkas, padat, dan berisi. Formatnya di HP jadi gampang dibaca saat lagi senggang di klinik. Worth it banget harganya."</p>
+                    <div class="font-bold text-gray-900">drg. Rina</div>
+                    <div class="text-sm text-brand">Dokter Gigi Umum</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-10">Pertanyaan Umum (FAQ)</h2>
+            
+            <div class="space-y-4">
+                <details class="group border border-gray-200 rounded-lg p-4 cursor-pointer">
+                    <summary class="font-semibold text-gray-800 list-none flex justify-between items-center">
+                        Apakah file bisa dibaca di HP?
+                        <span class="text-brand group-open:rotate-180 transition-transform">▼</span>
+                    </summary>
+                    <p class="text-gray-600 mt-3 text-sm">Ya, ebook berformat PDF yang dioptimalkan untuk dibaca di smartphone, tablet, maupun laptop.</p>
+                </details>
+                
+                <details class="group border border-gray-200 rounded-lg p-4 cursor-pointer">
+                    <summary class="font-semibold text-gray-800 list-none flex justify-between items-center">
+                        Bagaimana cara mengakses file setelah pembayaran?
+                        <span class="text-brand group-open:rotate-180 transition-transform">▼</span>
+                    </summary>
+                    <p class="text-gray-600 mt-3 text-sm">Sistem pembayaran kami terintegrasi otomatis. Setelah pembayaran berhasil, link download akan langsung dikirimkan ke email atau WhatsApp Anda.</p>
+                </details>
+
+                <details class="group border border-gray-200 rounded-lg p-4 cursor-pointer">
+                    <summary class="font-semibold text-gray-800 list-none flex justify-between items-center">
+                        Metode pembayaran apa saja yang didukung?
+                        <span class="text-brand group-open:rotate-180 transition-transform">▼</span>
+                    </summary>
+                    <p class="text-gray-600 mt-3 text-sm">Kami mendukung QRIS, Transfer Bank (Virtual Account), dan berbagai e-wallet seperti GoPay, OVO, dan Dana.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="bg-white border-t border-gray-100 py-8 text-center text-gray-500 text-sm">
+        <p>&copy; 2024 drg. Agam Ferry E., Sp.PM. All rights reserved.</p>
+        <p class="mt-2">Dibuat dengan ❤️ untuk rekan sejawat dan mahasiswa kedokteran gigi Indonesia.</p>
+    </footer>
+
+</body>
+</html>
